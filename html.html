@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf6ee">
+  <meta name="description" content="A little page with a lot of love, made just for Binsyo.">
+  <title>Binsyo — With All My Love</title>
+
+  <!-- All the website's styling is in this separate CSS file. -->
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the love letter website</a>
+
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <a class="wordmark" href="#home" aria-label="For Binsyo, back to the top">
+        <span aria-hidden="true">♡</span> for binsyo.
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#us">us</a>
+        <a href="#little-things">little things</a>
+        <a href="#letter">my letter <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="little-line" aria-hidden="true"></span> A little page, a lot of love</p>
+        <h1 id="hero-title">To Binsyo,<br>my favorite<br><em>person.</em></h1>
+        <p class="hero-message">Naa koy simple message para nimo.<br>You’ve seen my happy side and my sad side,<br class="desktop-break"> and I love you very much.</p>
+        <a class="button" href="#letter">Read my letter <span aria-hidden="true">♡</span></a>
+        <p class="small-note">made with love. just for you.</p>
+      </div>
+
+      <div class="photo-scene" id="us">
+        <span class="scene-sparkle sparkle-one" aria-hidden="true">✧</span>
+        <span class="scene-sparkle sparkle-two" aria-hidden="true">✧</span>
+        <figure class="polaroid">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="photo-window">
+            <!-- YOUR PHOTO: put your picture in the images folder.
+                 Change the src below to "images/our-photo.jpg" (or its actual filename).
+                 Then change the alt text to "Me and Binsyo together". -->
+            <img
+              class="couple-photo"
+              src="binyang.jpg"
+              alt="A decorative placeholder for our favorite photo together"
+              width="720"
+              height="840"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption>ikaw ug ako <span aria-hidden="true">♡</span></figcaption>
+        </figure>
+        <div class="love-stamp" aria-hidden="true">
+          <span>special delivery</span>
+          <strong>♡</strong>
+          <span>with all my love</span>
+        </div>
+        <p class="photo-note">my favorite kind of us.</p>
+      </div>
+    </section>
+
+    <div class="love-ribbon" aria-hidden="true">
+      <span>you + me</span><span>✳</span>
+      <span>one day at a time</span><span>✳</span>
+      <span>always with love</span>
+    </div>
+
+    <section class="reasons-section container" id="little-things" aria-labelledby="reasons-title">
+      <div class="section-heading">
+        <p class="eyebrow">The little things</p>
+        <h2 id="reasons-title">So many reasons.<br><em>Always you.</em></h2>
+        <p>Simple things, pero special kaayo para nako.</p>
+      </div>
+
+      <div class="reasons-grid">
+        <article class="reason-card rose-card">
+          <div class="card-top"><span class="card-number">01 /</span><span class="card-doodle" aria-hidden="true">☺</span></div>
+          <h3>Your smile</h3>
+          <p>Gamay ra nga smile nimo, happy na ko. You make my days sweeter.</p>
+          <span class="card-footnote">my favorite hello</span>
+        </article>
+        <article class="reason-card cream-card">
+          <div class="card-top"><span class="card-number">02 /</span><span class="card-doodle" aria-hidden="true">♡</span></div>
+          <h3>I can be me</h3>
+          <p>Nakita nimo akong happy ug sad side. With you, I can be myself.</p>
+          <span class="card-footnote">all the parts of me</span>
+        </article>
+        <article class="reason-card sage-card">
+          <div class="card-top"><span class="card-number">03 /</span><span class="card-doodle" aria-hidden="true">✧</span></div>
+          <h3>Our simple moments</h3>
+          <p>Bisan simple ra atong time together, special na para nako.</p>
+          <span class="card-footnote">little moments, big love</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="letter-section" id="letter" aria-labelledby="letter-title">
+      <div class="container letter-layout">
+        <div class="letter-intro">
+          <p class="eyebrow">Straight from my heart</p>
+          <h2 id="letter-title">A few words,<br><em>all my love.</em></h2>
+          <p>Para nimo, my baby.<br>A little reminder of how much you mean to me.</p>
+          <p class="handwritten-note">this one’s for you <span aria-hidden="true">↗</span></p>
+        </div>
+
+        <!-- The letter opens with native HTML. No JavaScript is needed. -->
+        <details class="love-letter">
+          <summary>
+            <span class="envelope-label">
+              <span class="envelope-to">To my favorite person</span>
+              <span class="envelope-name">Dear Binsyo,</span>
+              <span class="envelope-action">
+                <span class="closed-label">Open your letter</span>
+                <span class="open-label">Close your letter</span>
+                <span class="letter-arrow" aria-hidden="true">↗</span>
+              </span>
+            </span>
+            <span class="wax-seal" aria-hidden="true">♡</span>
+          </summary>
+          <div class="letter-content">
+            <p>I love you very much. I just want you to know kung unsa ka ka-special para nako. Nakita nimo akong sad side ug akong happy side. Nakita nimo nga dili ko always okay, pero naa pud koy days nga puno sa smile ug katawa. You have seen different parts of me, and I’m happy nga part ka sa akong life.</p>
+            <p>Dili man ta perfect, pero gusto ko nga we help each other to grow,then pilion ang love bisan sa lisod nga days. I want more simple moments with you—more stories, more smiles, and more time together.</p>
+            <p class="letter-promise">I hope ikaw na akong endgame, Binsyo.</p>
+            <p>I hope ikaw akong kauban in endgamet. I don’t know what the future will bring, pero karon, sure ko sa usa ka butang: <strong>love kaayo tika.</strong></p>
+            <p>Thank you for being you, my babyboy.</p>
+            <!-- You can add your name below if you want. -->
+            <p class="signature">With all my love <span aria-hidden="true">♡</span></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing container" aria-labelledby="closing-title">
+      <span class="closing-heart" aria-hidden="true">♡</span>
+      <p class="eyebrow">My little wish</p>
+      <h2 id="closing-title">Today, tomorrow,<br><em>ikaw gihapon.</em></h2>
+      <p>More days. More smiles. More us.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>For Binsyo, with love <span aria-hidden="true">♡</span></p>
+    <a href="#home">Back to the top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

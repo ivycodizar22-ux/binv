@@ -1,0 +1,377 @@
+/* FOR BINSYO — a small love scrapbook.
+   Change these colors to personalize the whole website. */
+:root {
+  --paper: #fbf6ee;
+  --ink: #493530;
+  --muted: #74605a;
+  --rose: #9c3e53;
+  --rose-dark: #7c2c40;
+  --pink: #f3dfdc;
+  --cream: #f2ead8;
+  --sage: #e8ecdf;
+  --line: #dfd4c7;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image: radial-gradient(#9c795210 0.7px, transparent 0.7px);
+  background-size: 7px 7px;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+::selection { background: #efd1d5; color: var(--ink); }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, a, summary { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 6px;
+  border-radius: 3px;
+}
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
+h1, h2 { letter-spacing: -0.055em; }
+h2 { font-size: clamp(2.6rem, 4.4vw, 4rem); line-height: 1.12; }
+h1 em, h2 em { color: var(--rose); font-weight: 400; }
+
+.container { width: min(1120px, calc(100% - 80px)); margin-inline: auto; }
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  padding: 10px 20px;
+  background: var(--paper);
+  border: 1px solid var(--rose);
+  transform: translateY(-180%);
+}
+.skip-link:focus { transform: translateY(0); }
+/* Header */
+.site-header { padding-top: 12px; }
+.header-inner {
+  min-height: 86px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.wordmark { font: italic 1.7rem var(--serif); letter-spacing: -0.05em; white-space: nowrap; }
+.wordmark span { color: var(--rose); padding-right: 5px; font-style: normal; }
+nav { display: flex; gap: 28px; }
+nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 0.8rem;
+  letter-spacing: 0.035em;
+}
+nav a:hover, .site-footer a:hover { color: var(--rose); text-decoration: underline; text-underline-offset: 5px; }
+
+/* The opening page and our photo */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 66px;
+  padding-block: 80px 78px;
+}
+.eyebrow {
+  color: var(--rose);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.hero .eyebrow { display: flex; align-items: center; gap: 12px; }
+.little-line { width: 26px; height: 1px; background: var(--rose); }
+h1 { margin-block: 23px 26px; font-size: clamp(3.9rem, 6.6vw, 6.15rem); line-height: 1.03; }
+.hero-message { max-width: 410px; color: var(--muted); font-size: 0.95rem; line-height: 1.9; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  min-height: 52px;
+  margin-top: 28px;
+  padding: 12px 23px;
+  border: 1px solid var(--rose);
+  border-radius: 4px;
+  background: var(--rose);
+  color: white;
+  font-size: 0.85rem;
+  transition: background 180ms ease, transform 180ms ease;
+}
+.button span { font-size: 1.35rem; line-height: 1; }
+.button:hover { background: var(--rose-dark); transform: translateY(-2px); }
+.small-note { margin-top: 17px; color: var(--muted); font: italic 0.91rem var(--serif); }
+.photo-scene { position: relative; padding: 22px 21px 36px 8px; min-width: 0; }
+.polaroid {
+  position: relative;
+  padding: 14px 14px 0;
+  border: 1px solid #e5dbcf;
+  background: #fffdf8;
+  box-shadow: 2px 8px 16px #5d3c2520, 14px 20px 36px #5d3c2510;
+  transform: rotate(4deg);
+}
+.photo-window { aspect-ratio: 6 / 7; overflow: hidden; background: #efdcd5; }
+.couple-photo { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.polaroid figcaption {
+  padding: 15px 4px 19px;
+  text-align: center;
+  color: var(--rose);
+  font: italic 1.6rem var(--serif);
+  letter-spacing: -0.03em;
+}
+.polaroid figcaption span { display: inline-block; padding-left: 8px; font-style: normal; }
+.tape {
+  position: absolute;
+  z-index: 1;
+  top: -18px;
+  left: 34%;
+  width: 34%;
+  height: 35px;
+  background: #d9c5a5a6;
+  background-image: repeating-linear-gradient(90deg, transparent 0 3px, #fffcf321 3px 4px);
+  border-inline: 2px dashed #fbf6ee70;
+  transform: rotate(-8deg);
+}
+.love-stamp {
+  position: absolute;
+  right: -20px;
+  bottom: 42px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 114px;
+  height: 114px;
+  border: 1px dashed var(--rose);
+  outline: 5px solid #f1d8d6;
+  border-radius: 50%;
+  background: #f1d8d6;
+  color: var(--rose-dark);
+  transform: rotate(13deg);
+}
+.love-stamp span { font-size: 0.43rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.love-stamp strong { font: 3rem/1.18 var(--serif); }
+.photo-note { padding-top: 26px; text-align: center; font: italic 1.1rem var(--serif); transform: rotate(-4deg); }
+.scene-sparkle { position: absolute; color: var(--rose); font: 3rem var(--serif); }
+.sparkle-one { top: -15px; right: -6px; }
+.sparkle-two { bottom: 66px; left: -35px; font-size: 2.4rem; }
+/* A small ribbon between the opening and the memories */
+.love-ribbon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(20px, 5vw, 78px);
+  padding: 21px 24px;
+  border-block: 1px solid var(--line);
+  background: #f3ebdf80;
+  color: var(--muted);
+  font: italic 1.12rem var(--serif);
+}
+.love-ribbon span:nth-child(even) { color: var(--rose); font-size: 1.15rem; }
+
+/* The little reasons */
+.reasons-section { padding-block: 88px 96px; }
+.section-heading { text-align: center; }
+.section-heading h2 { margin-block: 18px; }
+.section-heading > p:last-child { color: var(--muted); font-size: 0.92rem; }
+.reasons-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 42px; }
+.reason-card {
+
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 25px 29px 27px;
+  border: 1px solid #49353012;
+  border-radius: 3px;
+}
+.rose-card { background: var(--pink); transform: rotate(-1deg); }
+.cream-card { background: var(--cream); transform: rotate(1deg); }
+.sage-card { background: var(--sage); transform: rotate(-1deg); }
+.card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 26px; }
+.card-number { color: var(--muted); font-size: 0.67rem; letter-spacing: 0.12em; }
+.card-doodle { color: var(--rose); font: 2.7rem/1 var(--serif); }
+.reason-card h3 { margin-bottom: 12px; font-size: 1.6rem; line-height: 1.15; letter-spacing: -0.035em; }
+.reason-card > p { color: #60504a; font-size: 0.88rem; line-height: 1.85; }
+.card-footnote { margin-top: auto; padding-top: 28px; color: var(--muted); font: italic 0.95rem var(--serif); }
+
+/* A real, keyboard-accessible HTML envelope */
+.letter-section { padding-block: 84px; border-block: 1px solid var(--line); background: #f3ede2; }
+.letter-layout { display: grid; grid-template-columns: 0.82fr 1.18fr; align-items: start; gap: 74px; }
+.letter-intro { padding-top: 20px; }
+.letter-intro h2 { margin-block: 20px 24px; }
+.letter-intro > p:not(.eyebrow):not(.handwritten-note) { color: var(--muted); font-size: 0.92rem; }
+.handwritten-note { margin-top: 30px; color: var(--rose); font: italic 1.15rem var(--serif); transform: rotate(-4deg); }
+.handwritten-note span { display: inline-block; padding-left: 18px; font: 2rem var(--serif); }
+.love-letter {
+  min-width: 0;
+  background: #fffdf8;
+  border: 1px solid #ddd0c0;
+  border-radius: 4px;
+  box-shadow: 0 10px 24px #6d4c3310;
+}
+.love-letter summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 42px 35px 36px;
+  cursor: pointer;
+  list-style: none;
+  background: linear-gradient(150deg, #f5e9df65 0 25%, transparent 25% 100%);
+  border-radius: 4px;
+}
+.love-letter summary::-webkit-details-marker { display: none; }
+.envelope-label { display: flex; flex-direction: column; align-items: flex-start; }
+.envelope-to { color: var(--muted); font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.envelope-name { margin-top: 13px; font: italic 2.45rem/1.25 var(--serif); letter-spacing: -0.04em; }
+.envelope-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  margin-top: 23px;
+  color: var(--rose);
+  font-size: 0.76rem;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.letter-arrow { font-size: 1.25rem; }
+.open-label { display: none; }
+.love-letter[open] .open-label { display: inline; }
+.love-letter[open] .closed-label { display: none; }
+.love-letter[open] .letter-arrow { transform: rotate(-90deg); }
+.love-letter[open] summary { border-bottom: 1px solid var(--line); }
+.wax-seal {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  border: 5px double #bd6575;
+  border-radius: 48% 52% 45% 55%;
+  background: var(--rose);
+  color: #fff6ed;
+  box-shadow: 2px 4px 0 #7c2c4020;
+  font: 2.5rem var(--serif);
+  transform: rotate(-12deg);
+  transition: transform 180ms ease;
+}
+.love-letter summary:hover .wax-seal { transform: rotate(0deg); }
+.letter-content { padding: 32px 35px 38px; }
+.letter-content p { margin-bottom: 20px; font-size: 0.94rem; line-height: 1.95; }
+.letter-content p:last-child { margin-bottom: 0; }
+.letter-content .letter-promise { padding-block: 6px; color: var(--rose); font: italic 1.7rem/1.4 var(--serif); letter-spacing: -0.025em; }
+.letter-content .signature { margin-top: 27px; color: var(--rose); font: italic 1.45rem var(--serif); }
+
+/* Our little ending */
+.closing { padding-block: 76px 80px; text-align: center; }
+.closing-heart { display: inline-block; margin-bottom: 16px; color: var(--rose); font: 3.9rem/1 var(--serif); animation: heartbeat 3.5s ease-in-out infinite; }
+.closing h2 { margin-block: 20px; }
+.closing > p:last-child { color: var(--muted); font-size: 0.9rem; }
+.site-footer { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-block: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.72rem; }
+.site-footer a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; }
+.site-footer p span { color: var(--rose); }
+@keyframes heartbeat { 0%, 70%, 100% { transform: scale(1); } 35% { transform: scale(1.08); } }
+
+/* Tablet */
+@media (max-width: 960px) {
+  .container { width: calc(100% - 56px); }
+  .hero { gap: 35px; padding-block: 65px; }
+  h1 { font-size: clamp(3.55rem, 7.1vw, 5rem); }
+  .desktop-break { display: none; }
+  .love-stamp { right: -5px; width: 95px; height: 95px; }
+  .love-stamp span { font-size: 0.37rem; }
+  .photo-scene { padding-right: 14px; }
+  .reasons-grid { gap: 16px; }
+  .reason-card { padding: 23px 21px; }
+  .reason-card h3 { font-size: 1.4rem; }
+  .letter-layout { gap: 38px; grid-template-columns: 0.8fr 1.2fr; }
+  .love-letter summary { padding: 30px 26px; }
+  .envelope-name { font-size: 2.1rem; }
+  .wax-seal { width: 62px; height: 62px; font-size: 2rem; }
+  .letter-content { padding: 28px 26px 32px; }
+}
+/* Phones and small tablets */
+@media (max-width: 700px) {
+  .container { width: calc(100% - 40px); }
+  .site-header { padding-top: 0; }
+  .header-inner { min-height: 78px; gap: 12px; }
+  .wordmark { font-size: 1.4rem; }
+  nav { gap: 16px; }
+  nav a { font-size: 0.69rem; gap: 6px; }
+  .hero { grid-template-columns: 1fr; gap: 38px; padding-block: 48px 42px; }
+  .hero-copy { text-align: center; }
+  .hero .eyebrow { justify-content: center; font-size: 0.59rem; }
+  h1 { margin-block: 22px; font-size: clamp(3.7rem, 12vw, 5.2rem); }
+  .hero-message { margin-inline: auto; font-size: 0.9rem; }
+  .button { margin-top: 23px; }
+  .photo-scene { width: min(83%, 345px); margin: 16px auto 0; padding: 14px 8px 15px; }
+  .polaroid { padding: 11px 11px 0; }
+  .polaroid figcaption { font-size: 1.4rem; padding-block: 14px 17px; }
+  .love-stamp { right: -26px; bottom: 55px; }
+  .sparkle-one { right: -30px; top: -20px; }
+  .sparkle-two { left: -25px; bottom: 95px; }
+  .photo-note { padding-top: 27px; font-size: 1rem; }
+  .love-ribbon { gap: 18px; padding: 18px 16px; font-size: 0.83rem; }
+  .love-ribbon span:nth-child(even) { font-size: 0.85rem; }
+  .reasons-section { padding-block: 56px 62px; }
+  h2 { font-size: clamp(2.5rem, 8vw, 3.4rem); }
+  .section-heading > p:last-child { font-size: 0.85rem; }
+  .reasons-grid { grid-template-columns: 1fr; gap: 21px; max-width: 440px; margin: 32px auto 0; }
+  .reason-card { padding: 24px 27px; }
+  .card-top { margin-bottom: 17px; }
+  .reason-card h3 { font-size: 1.65rem; }
+  .card-footnote { padding-top: 20px; }
+  .letter-section { padding-block: 54px; }
+  .letter-layout { grid-template-columns: 1fr; gap: 30px; max-width: 480px; }
+  .letter-intro { padding: 0; text-align: center; }
+  .letter-intro h2 { margin-block: 16px 19px; }
+  .handwritten-note { margin-top: 20px; }
+  .handwritten-note span { transform: rotate(90deg); }
+  .love-letter summary { padding: 30px 24px 24px; }
+  .envelope-name { font-size: 2.15rem; }
+  .letter-content { padding: 26px 24px 30px; }
+  .letter-content p { font-size: 0.9rem; }
+  .letter-content .letter-promise { font-size: 1.6rem; }
+  .closing { padding-block: 54px; }
+  .site-footer { flex-wrap: wrap; justify-content: center; gap: 0 20px; text-align: center; padding-block: 17px; }
+}
+/* Keep the smallest phones comfortable, too. */
+@media (max-width: 380px) {
+  .container { width: calc(100% - 32px); }
+  .header-inner { flex-direction: column; justify-content: center; gap: 0; padding-top: 12px; }
+  nav { gap: 25px; }
+  .hero { padding-top: 38px; }
+  h1 { font-size: 3.55rem; }
+  .hero .eyebrow { font-size: 0.53rem; gap: 8px; }
+  .love-ribbon { gap: 12px; font-size: 0.72rem; }
+  .love-ribbon span:nth-child(even) { font-size: 0.7rem; }
+  .love-stamp { width: 84px; height: 84px; right: -17px; }
+  .love-stamp span { font-size: 0.32rem; }
+  .love-stamp strong { font-size: 2.5rem; }
+  .love-letter summary { padding-inline: 20px; }
+  .envelope-name { font-size: 1.9rem; }
+  .envelope-to { font-size: 0.54rem; }
+  .wax-seal { width: 55px; height: 55px; }
+  .letter-content { padding-inline: 20px; }
+}
+
+/* Respect the visitor's motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
